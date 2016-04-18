@@ -1,0 +1,1 @@
+![](https://github.com/Chambe-Carnet/chambecarnet/blob/master/documentation/maquettes/jobs-detail.jpg)
